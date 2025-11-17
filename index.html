@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aveksana Pitch for Lapland UAS</title>
+    
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Load Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,700&family=MuseoModerno:wght@700&display=swap" rel="stylesheet">
+    
+    <!-- Configure Tailwind with Aveksana Branding -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'dark-teal': '#003B3E',
+                        'teal': '#016367', // Using this for body text for better contrast
+                        'medium-teal': '#01949A',
+                        'seafoam-green': '#49C3A3',
+                        'dark-grey': '#7A7A7A',
+                        'grey': '#B4B4B4',
+                        'light-gray-blue': '#D9E3E5',
+                        'light-grey': '#E8E8E8',
+                        'off-white': '#FAFAFA',
+                    },
+                    fontFamily: {
+                        'heading': ['MuseoModerno', 'sans-serif'],
+                        'sans': ['DM Sans', 'sans-serif'],
+                    },
+                    fontSize: {
+                        'base': '18px',
+                        'lg': '1.125rem', // 18px
+                        'xl': '1.25rem', // 20px
+                        '2xl': '1.5rem', // 24px
+                        '3xl': '1.875rem', // 30px
+                        '4xl': '2.5rem', // 40px
+                        '5xl': '3.125rem', // 50px
+                    },
+                }
+            }
+        }
+    </script>
+    
+    <style>
+        /* Apply base font size */
+        body {
+            font-size: 18px;
+        }
+        
+        /* Animation for fade-in effect */
+        .fade-in-section {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+        }
+        .fade-in-section.is-visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body class="bg-off-white text-dark-teal antialiased font-sans">
+
+    <!-- Header / Navigation -->
+    <header class="bg-white shadow-sm sticky top-0 z-50">
+        <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo -->
+                <div class="flex-shrink-0 flex items-center">
+                    <span class="font-heading text-3xl font-bold text-dark-teal">Aveksana</span>
+                </div>
+                <!-- Call to Action Button -->
+                <div>
+                    <a href="https://calendar.app.google/DYwjAUB6yo793jKXA" target="_blank" rel="noopener noreferrer" class="inline-flex items-center px-4 py-2 border border-transparent text-base font-bold rounded-md shadow-sm text-white bg-medium-teal hover:bg-teal focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-medium-teal font-sans">
+                        Request Pilot
+                    </a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        
+        <!-- Hero Section -->
+        <section class="bg-white py-24 sm:py-32">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <h1 class="text-4xl md:text-5xl font-bold font-heading text-dark-teal leading-tight">
+                    Strengthening the Thesis Journey at <span class="text-medium-teal">Lapland UAS</span>
+                </h1>
+                <p class="mt-6 text-lg text-dark-teal max-w-3xl mx-auto">
+                    Aveksana is a <strong class="font-bold text-dark-teal">pedagogical partner</strong> designed to complement and enhance your existing processes, including Wihi and research method courses—turning friction into a guided, supportive experience.
+                </p>
+                <div class="mt-10">
+                    <a href="#features" class="inline-flex items-center px-6 py-3 border border-transparent text-base font-bold rounded-md text-white bg-teal hover:bg-dark-teal font-sans">
+                        See The Value
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 2: Unified Ecosystem -->
+        <section class="py-20 bg-off-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <h2 class="text-4xl font-bold font-heading text-dark-teal fade-in-section">
+                    A Unified Ecosystem for Students & Supervisors
+                </h2>
+            </div>
+        </section>
+        
+        <!-- Section 3: Features / Value Prop -->
+        <section id="features" class="py-20 bg-off-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+
+                    <!-- Card 1: For Students -->
+                    <div class="bg-white p-8 rounded-lg shadow-lg fade-in-section">
+                        <div class="inline-flex items-center justify-center h-12 w-12 rounded-md bg-seafoam-green text-white">
+                            <!-- Icon: Book Open -->
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="h-6 w-6"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.246 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" /></svg>
+                        </div>
+                        <h3 class="mt-4 text-2xl font-bold text-dark-teal font-heading">
+                            For Students: Clarity & Motivation
+                        </h3>
+                        <p class="mt-2 text-lg text-dark-teal">
+                            Providing a clear path forward to apply learnings from research method courses.
+                        </p>
+                        <ul class="mt-6 space-y-4 text-lg text-dark-teal">
+                            <li class="flex items-start">
+                                <svg class="flex-shrink-0 h-6 w-6 text-seafoam-green" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" /></svg>
+                                <span class="ml-3"><strong class="font-bold text-dark-teal">Overcome the "Blank Page":</strong> AI-powered tools help students find valid topics and refine arguments.</span>
+                            </li>
+                            <li class="flex items-start">
+                                <svg class="flex-shrink-0 h-6 w-6 text-seafoam-green" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" /></svg>
+                                <span class="ml-3"><strong class="font-bold text-dark-teal">Structured Path:</strong> Pedagogical scaffolding guides students from start to finish, building independence.</span>
+                            </li>
+                            <li class="flex items-start">
+                                <svg class="flex-shrink-0 h-6 w-6 text-seafoam-green" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" /></svg>
+                                <span class="ml-3"><strong class="font-bold text-dark-teal">Well-being Support:</strong> Simple check-ins allow students to flag when they feel overwhelmed, lost, or unmotivated.</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Card 2: For Supervisors -->
+                    <div class="bg-white p-8 rounded-lg shadow-lg fade-in-section">
+                         <div class="inline-flex items-center justify-center h-12 w-12 rounded-md bg-seafoam-green text-white">
+                            <!-- Icon: Briefcase -->
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="h-6 w-6"><path stroke-linecap="round" stroke-linejoin="round" d="M20.25 14.15v4.07a2.25 2.25 0 0 1-2.25 2.25H5.625a2.25 2.25 0 0 1-2.25-2.25v-4.07m16.5 0M20.25 14.15v-4.07a2.25 2.25 0 0 0-2.25-2.25H5.625a2.25 2.25 0 0 0-2.25 2.25v4.07m16.5 0v-4.07a2.25 2.25 0 0 0-2.25-2.25H5.625a2.25 2.25 0 0 0-2.25 2.25v4.07" /></svg>
+                        </div>
+                        <h3 class="mt-4 text-2xl font-bold text-dark-teal font-heading">
+                            For Supervisors: From Admin to Mentorship
+                        </h3>
+                        <p class="mt-2 text-lg text-dark-teal">
+                            Giving supervisors their most valuable resource back: <strong class="font-bold text-dark-teal">time</strong>.
+                        </p>
+                        <ul class="mt-6 space-y-4 text-lg text-dark-teal">
+                            <li class="flex items-start">
+                                <svg class="flex-shrink-0 h-6 w-6 text-seafoam-green" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" /></svg>
+                                <span class="ml-3"><strong class="font-bold text-dark-teal">Instant Progress Tracking:</strong> A holistic dashboard shows who is on track and who is stuck.</span>
+                            </li>
+                            <li class="flex items-start">
+                                <svg class="flex-shrink-0 h-6 w-6 text-seafoam-green" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" /></svg>
+                                <span class="ml-3"><strong class="font-bold text-dark-teal">Proactive Human-Centric Alerts:</strong> Get notified of stalled students or low motivation reports, allowing for supportive intervention.</span>
+                            </li>
+                            <li class="flex items-start">
+                                <svg class="flex-shrink-0 h-6 w-6 text-seafoam-green" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" /></svg>
+                                <span class="ml-3"><strong class="font-bold text-dark-teal">Reduced Admin Load:</strong> Automated quality checks (logic, plagiarism) and reminders cut down on repetitive emails.</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 4: University Value / Impact -->
+        <section class="py-20 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                    
+                    <!-- Text Content -->
+                    <div class="fade-in-section">
+                        <h2 class="text-4xl font-bold font-heading text-dark-teal">
+                            For the University: Verifiable Impact
+                        </h2>
+                        <p class="mt-4 text-lg text-dark-teal">
+                            Aveksana delivers quantifiable results that address the high financial and reputational costs of non-completion, strengthening the investments you've already made in tools like Wihi.
+                        </p>
+                        <p class="mt-4 text-lg text-dark-teal">
+                            Our pilot programs demonstrate clear, measurable improvements across the board.
+                        </p>
+                    </div>
+
+                    <!-- Bar Chart (Based on PDF) -->
+                    <div class="space-y-6 fade-in-section">
+                        <!-- Bar 1 -->
+                        <div>
+                            <div class="flex justify-between items-center mb-1">
+                                <span class="text-lg font-bold text-dark-teal">Increase in On-Time Completion</span>
+                                <span class="text-lg font-bold text-medium-teal">60%</span>
+                            </div>
+                            <div class="w-full bg-light-grey rounded-full h-4">
+                                <div class="bg-seafoam-green h-4 rounded-full" style="width: 60%"></div>
+                            </div>
+                        </div>
+                        <!-- Bar 2 -->
+                        <div>
+                            <div class="flex justify-between items-center mb-1">
+                                <span class="text-lg font-bold text-dark-teal">Reduction in Supervisor Admin Load</span>
+                                <span class="text-lg font-bold text-medium-teal">45%</span>
+                            </div>
+                            <div class="w-full bg-light-grey rounded-full h-4">
+                                <div class="bg-seafoam-green h-4 rounded-full" style="width: 45%"></div>
+                            </div>
+                        </div>
+                        <!-- Bar 3 -->
+                        <div>
+                            <div class="flex justify-between items-center mb-1">
+                                <span class="text-lg font-bold text-dark-teal">Improvement in First-Submission Quality</span>
+                                <span class="text-lg font-bold text-medium-teal">70%</span>
+                            </div>
+                            <div class="w-full bg-light-grey rounded-full h-4">
+                                <div class="bg-seafoam-green h-4 rounded-full" style="width: 70%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Section 5: Trust & Integration -->
+        <section class="py-20 bg-off-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center">
+                    <h2 class="text-4xl font-bold font-heading text-dark-teal fade-in-section">
+                        A Secure, Complementary Partner
+                    </h2>
+                    <p class="mt-4 text-lg text-dark-teal max-w-2xl mx-auto fade-in-section">
+                        We are built to <strong class="font-bold text-dark-teal">Streamline, Don't Replace</strong>. Aveksana is designed to be a seamless, secure part of your existing university ecosystem.
+                    </p>
+                </div>
+                
+                <div class="mt-16 grid grid-cols-1 md:grid-cols-3 gap-12 text-center">
+                    <!-- Feature 1: Integration -->
+                    <div class="fade-in-section">
+                        <div class="inline-flex items-center justify-center h-12 w-12 rounded-md bg-medium-teal text-white">
+                            <!-- Icon: Puzzle -->
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="h-6 w-6"><path stroke-linecap="round" stroke-linejoin="round" d="M16.5 10.5V6.75a4.5 4.5 0 1 0-9 0v3.75m-.75 11.25h10.5a2.25 2.25 0 0 0 2.25-2.25v-6.75a2.25 2.25 0 0 0-2.25-2.25H6.75a2.25 2.25 0 0 0-2.25 2.25v6.75a2.25 2.25 0 0 0 2.25 2.25Z" /></svg>
+                        </div>
+                        <h3 class="mt-5 text-2xl font-bold text-dark-teal font-heading">Seamless Integration</h3>
+                        <p class="mt-2 text-lg text-dark-teal">
+                            Full API integration to connect with your current LMS, SIS, and other systems. Single Sign-On (SSO) enabled.
+                        </p>
+                    </div>
+                    <!-- Feature 2: Security -->
+                    <div class="fade-in-section">
+                        <div class="inline-flex items-center justify-center h-12 w-12 rounded-md bg-medium-teal text-white">
+                            <!-- Icon: Shield -->
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="h-6 w-6"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75 11.25 15 15 9.75m-3-7.036A11.959 11.959 0 0 1 3.598 6 11.99 11.99 0 0 0 3 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.333 9-6.03 9-11.623 0-1.662-.509-3.223-1.402-4.598A11.959 11.959 0 0 1 12 2.714Z" /></svg>
+                        </div>
+                        <h3 class="mt-5 text-2xl font-bold text-dark-teal font-heading">Built for Trust</h3>
+                        <p class="mt-2 text-lg text-dark-teal">
+                            GDPR compliant by design, with secure EU data hosting and robust, role-based data encryption.
+                        </p>
+                    </div>
+                    <!-- Feature 3: Ecosystem -->
+                    <div class="fade-in-section">
+                        <div class="inline-flex items-center justify-center h-12 w-12 rounded-md bg-medium-teal text-white">
+                            <!-- Icon: Arrows -->
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="h-6 w-6"><path stroke-linecap="round" stroke-linejoin="round" d="M7.5 21 3 16.5m0 0L7.5 12M3 16.5h13.5m0-13.5L21 7.5m0 0L16.5 12M21 7.5H7.5" /></svg>
+                        </div>
+                        <h3 class="mt-5 text-2xl font-bold text-dark-teal font-heading">Enhances Your Ecosystem</h3>
+                        <p class="mt-2 text-lg text-dark-teal">
+                            Acts as a "bridge," not another "silo." We provide the pedagogical support that complements your existing tools like Wihi.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Section 6: Final CTA -->
+        <section class="bg-dark-teal">
+            <div class="max-w-7xl mx-auto py-16 px-4 sm:px-6 lg:py-24 lg:px-8 text-center">
+                <h2 class="text-4xl font-bold font-heading text-white">
+                    Let's Build This Together
+                </h2>
+                <p class="mt-4 text-lg leading-6 text-off-white">
+                    We invite Lapland UAS to a collaborative, no-risk pilot program. Let's work together to prove the value for your specific faculty and measure the impact from day one.
+                </p>
+                <a href="https://calendar.app.google/DYwjAUB6yo793jKXA" target="_blank" rel="noopener noreferrer" class="mt-8 w-full inline-flex items-center justify-center px-6 py-3 border border-transparent text-lg font-bold rounded-md text-dark-teal bg-white hover:bg-light-grey sm:w-auto font-sans">
+                    Book a Meeting
+                </a>
+            </div>
+        </section>
+        
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-white">
+        <div class="max-w-7xl mx-auto py-12 px-4 sm:px-6 lg:px-8">
+            <p class="text-center text-base text-dark-grey">
+                &copy; 2025 Aveksana. All rights reserved. | Contact: <a href="mailto:surya.yadav@aveksana.com" class="font-bold text-dark-grey hover:text-teal">surya.yadav@aveksana.com</a>
+            </p>
+        </div>
+    </footer>
+
+    <!-- JavaScript for Animations -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const sections = document.querySelectorAll('.fade-in-section');
+            
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('is-visible');
+                    }
+                });
+            }, {
+                threshold: 0.1
+            });
+
+            sections.forEach(section => {
+                observer.observe(section);
+            });
+        });
+    </script>
+
+</body>
+</html>
